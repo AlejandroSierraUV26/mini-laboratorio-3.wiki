@@ -149,3 +149,50 @@ se maneja el evento cuando se presiona el botón correspondiente al índice 2 en
 Se verifica si la lista de dulces (modelo.lista_dulces) tiene al menos un elemento, también se muestra el panel de eliminación.
 
 Si la lista de dulces tiene elementos, se oculta el panel principal y se muestra el panel de eliminación en la vista. En caso contrario, se muestra un mensaje de advertencia indicando que no se pueden eliminar dulces si no se ha ingresado al menos uno.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Controlador 12](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/36a693af-7cb9-493c-95f7-8fa90ad832d3)
+
+se maneja el evento cuando se presiona el botón vista.botonEliminar. Este botón se utiliza para eliminar un producto de la lista de dulces.
+
+![Controlador 12-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/f3a4e5a0-ab7b-4952-88d2-f15a34f6adbd)
+
+Se obtiene el contenido del campo de texto de eliminación y se realiza un recorrido en la lista de dulces para buscar un producto con el código ingresado.
+
+![Controlador 12-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/7e4623e3-5267-4db6-aac6-440a57fcaffe)
+
+Si se encuentra un producto con el código ingresado, se verifica que el código tenga una longitud de 6 caracteres y se procede a eliminar el producto de la lista de dulces.
+
+![Controlador 12-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/0b6dcd33-8966-4424-ae87-557e53348d79)
+
+Si no se encuentra un producto con el código ingresado, se muestra un mensaje de advertencia indicando que el código parece no existir.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Controlador 13](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/2ba34893-38ee-478c-96d4-245aec9f1b59)
+
+Aquí está la documentación para cada parte del código:
+
+![Controlador 13-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/f0567313-2aa2-42e2-8c95-999878589c3e)
+
+Este bloque de código se ejecuta cuando se activa un evento en el cuarto botón de un arreglo llamado botonesPanelPrincipal dentro de un objeto vista. La acción realizada consiste en ocultar el panel principal y mostrar el panel de búsqueda en la interfaz gráfica.
+
+![Controlador 13-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/67cccadc-af60-47fe-a011-4b9a2bc35aeb)
+
+Este bloque de código se ejecuta cuando se activa un evento en un botón llamado botonBuscar dentro de un objeto vista. 
+
+El propósito de este bloque es realizar una búsqueda en una lista de dulces (presumiblemente almacenada en un objeto modelo) utilizando un código ingresado por el usuario.
+
+Se obtiene el texto ingresado en un componente de área de texto llamado areaTextoBuscar y se almacena en una variable llamada contenido9 después de eliminar cualquier espacio en blanco alrededor.
+
+Luego se itera sobre la lista de dulces (modelo.lista_dulces) para encontrar el dulce con el código ingresado.
+
+Si se encuentra un dulce con el código ingresado, se verifica si el código tiene una longitud menor a 6 caracteres o si está vacío. En caso afirmativo, se muestra un mensaje de advertencia.
+
+Si el código tiene una longitud válida, se actualizan las etiquetas de búsqueda en la interfaz gráfica con los datos del dulce encontrado.
+
+Si no se encuentra un dulce con el código ingresado, se muestra un mensaje de advertencia.
+
+
+
