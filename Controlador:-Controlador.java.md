@@ -94,8 +94,58 @@ Si el evento proviene del botón vista.botonEnviarActualizar, se itera sobre la 
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-![Controlador 9](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/ed39e8a3-a73c-49f5-9aa8-5c5db46da286)
+![Controlador 9](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/2a3f4700-99f0-4222-b2eb-26079d94f05f)
 
+se maneja otro evento de acción. Aquí está la descripción de ese evento:
 
+![Controlador 9-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/df0fe9a0-7732-4c3f-afb3-c11acbe9de65)
 
+Si el evento proviene del botón vista.botonEnviarActualizarOpciones, se realizan las siguientes acciones:
 
+Se inicializan variables booleanas para verificar si hay campos vacíos y si hay errores en los valores ingresados.
+
+Se declaran las variables cantidad_actualizar y precio_actualizar como de tipo Short e inicializadas con el valor 0.
+
+![Controlador 9-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/0f9a4ec8-afd7-4b03-bd35-257e57a02d36)
+
+Se obtienen los valores ingresados en los campos de texto y se eliminan los espacios en blanco al principio y al final.
+
+![Controlador 9-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/efec9fe8-7726-45af-9794-7268d84069ed)
+
+Se verifica si todos los campos están vacíos. Si es así, se muestra un mensaje de advertencia indicando que se debe seleccionar y llenar al menos una opción para actualizar.
+
+![Controlador 9-4](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/0d5f7c2c-5624-48ef-8629-dcf232b0a167)
+
+Se intenta convertir los valores de precio y cantidad ingresados en los campos de texto a tipos short, pero solo si ambos campos no están vacíos. Si ocurre algún error en la conversión, se muestra un mensaje de advertencia indicando que solo se permiten valores numéricos en los campos de precio y cantidad.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Controlador 10](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/a5b62562-8fa6-40b2-b623-194020b1259d)
+
+se realiza la actualización de los datos de un producto en la lista de dulces.
+
+![Controlador 10-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/07842ad0-36a9-4e02-a1f4-dad0aa8fea80)
+
+Se verifica si campos_vacios es true y !ValorError es true, lo que significa que no hay campos vacíos y no hubo errores en los valores ingresados.
+
+![Controlador 10-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/e3b72fd2-f7bd-4a77-833e-bca6293fd23d)
+
+Se recorre la lista de dulces (modelo.lista_dulces) para encontrar el producto que coincide con el código ingresado en el campo de texto (vista.areaTextoActualizar).
+
+![Controlador 10-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/6c4183f6-d715-4d65-be68-4f712f7a0d22)
+
+Dentro del bucle, se verifica qué opciones de actualización se han seleccionado mediante los checkboxes (vista.checkBox1, vista.checkBox2, vista.checkBox3). Si una opción está seleccionada, se actualiza el campo correspondiente del producto.
+
+![Controlador 10-4](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/50f3ecba-b138-43a7-8169-035d1d24c982)
+
+Después de realizar la actualización, se muestra un mensaje de información indicando que el producto ha sido actualizado, se reinician los checkboxes y los campos de texto relacionados, se oculta el panel de actualización de datos y se muestra el panel principal en la vista.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Controlador 11](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/287de02c-c485-4b1c-9ab7-3a70cd27e537)
+
+se maneja el evento cuando se presiona el botón correspondiente al índice 2 en el arreglo vista.botonesPanelPrincipal. Este botón se utiliza para mostrar el panel de eliminación en la vista.
+
+![Controlador 11-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/714dff57-946f-4564-88af-dd466ede19f6)
+
+Se verifica si la lista de dulces (modelo.lista_dulces) tiene al menos un elemento, también se muestra el panel de eliminación. Si la lista no tiene al menos un dulce se le mostrará al usuario un mensaje de advertencia diciendo "No se pueden Eliminar dulces, sino ha ingresado al menos 1","Advertencia".
