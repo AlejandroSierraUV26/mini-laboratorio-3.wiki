@@ -54,7 +54,7 @@ Si todos los campos de texto están llenos, se realiza un intento de convertir l
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-![Controlador 7](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/7293e619-38ca-41f6-a917-fe8d88c2cb89)
+![Controlador 7](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/63068d74-b729-4f48-b4ab-a56aa34cca99)
 
 Este fragmento de código hace parte del else anterior. Entonces a continuación se presenta una descripción de cada componente del código:
 
@@ -74,9 +74,10 @@ Si no hay errores, se crea un nuevo objeto Dulce utilizando los valores ingresad
 
 Se muestra un mensaje informativo que muestra el código generado.
 
-![Controlador 7-5](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/d49b3390-1ed6-4fbe-aaff-fc5481bfde3c)
+![Controlador 7-5](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/665c73df-ffb4-4c06-b5fc-ff16de3d1ebf)
 
 Se restablecen los campos de texto a su estado inicial y se oculta el panel de inserción. Luego, se muestra el panel principal y se agrega a la vista.
+
 
 
 
