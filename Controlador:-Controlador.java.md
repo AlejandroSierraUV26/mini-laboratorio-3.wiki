@@ -170,7 +170,7 @@ Si no se encuentra un producto con el código ingresado, se muestra un mensaje d
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-![Controlador 13](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/2ba34893-38ee-478c-96d4-245aec9f1b59
+![Controlador 13](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/03e0cbb4-c674-4fad-b038-7fac5a7ec1ec)
 
 A continuación se documenta cada fragmento del código:
 
