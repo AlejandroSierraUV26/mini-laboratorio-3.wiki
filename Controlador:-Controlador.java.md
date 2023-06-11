@@ -146,6 +146,6 @@ Después de realizar la actualización, se muestra un mensaje de información in
 
 se maneja el evento cuando se presiona el botón correspondiente al índice 2 en el arreglo vista.botonesPanelPrincipal. Este botón se utiliza para mostrar el panel de eliminación en la vista.
 
-![Controlador 11-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/714dff57-946f-4564-88af-dd466ede19f6)
+Se verifica si la lista de dulces (modelo.lista_dulces) tiene al menos un elemento, también se muestra el panel de eliminación.
 
-Se verifica si la lista de dulces (modelo.lista_dulces) tiene al menos un elemento, también se muestra el panel de eliminación. Si la lista no tiene al menos un dulce se le mostrará al usuario un mensaje de advertencia diciendo "No se pueden Eliminar dulces, sino ha ingresado al menos 1","Advertencia".
+Si la lista de dulces tiene elementos, se oculta el panel principal y se muestra el panel de eliminación en la vista. En caso contrario, se muestra un mensaje de advertencia indicando que no se pueden eliminar dulces si no se ha ingresado al menos uno.
