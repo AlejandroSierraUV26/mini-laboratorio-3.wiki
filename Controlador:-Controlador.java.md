@@ -56,7 +56,7 @@ Si todos los campos de texto están llenos, se realiza un intento de convertir l
 
 ![Controlador 7](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/63068d74-b729-4f48-b4ab-a56aa34cca99)
 
-Este fragmento de código hace parte del else anterior. Entonces a continuación se presenta una descripción de cada componente del código:
+Este fragmento de código hace parte del else if anterior. Entonces a continuación se presenta una descripción de cada componente del código:
 
 ![Controlador 7-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/7f82c943-7585-4f78-b7d0-e628c99c7fb8)
 
