@@ -170,21 +170,21 @@ Si no se encuentra un producto con el código ingresado, se muestra un mensaje d
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
-![Controlador 13](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/2ba34893-38ee-478c-96d4-245aec9f1b59)
+![Controlador 13](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/2ba34893-38ee-478c-96d4-245aec9f1b59
 
-Aquí está la documentación para cada parte del código:
+A continuación se documenta cada fragmento del código:
 
 ![Controlador 13-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/f0567313-2aa2-42e2-8c95-999878589c3e)
 
-Este bloque de código se ejecuta cuando se activa un evento en el cuarto botón de un arreglo llamado botonesPanelPrincipal dentro de un objeto vista. La acción realizada consiste en ocultar el panel principal y mostrar el panel de búsqueda en la interfaz gráfica.
+Este bloque de código se ejecuta cuando se activa un evento en el cuarto botón del arreglo llamado botonesPanelPrincipal dentro de un objeto vista. La acción realizada consiste en ocultar el panel principal y mostrar el panel de búsqueda en la interfaz gráfica.
 
 ![Controlador 13-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/67cccadc-af60-47fe-a011-4b9a2bc35aeb)
 
-Este bloque de código se ejecuta cuando se activa un evento en un botón llamado botonBuscar dentro de un objeto vista. 
+Este bloque de código se ejecuta cuando se activa un evento en el llamado botonBuscar dentro de un objeto vista. 
 
 El propósito de este bloque es realizar una búsqueda en una lista de dulces (presumiblemente almacenada en un objeto modelo) utilizando un código ingresado por el usuario.
 
-Se obtiene el texto ingresado en un componente de área de texto llamado areaTextoBuscar y se almacena en una variable llamada contenido9 después de eliminar cualquier espacio en blanco alrededor.
+Se obtiene el texto ingresado en el componente de área de texto llamado areaTextoBuscar y se almacena en la variable llamada contenido9 después de eliminar cualquier espacio en blanco alrededor.
 
 Luego se itera sobre la lista de dulces (modelo.lista_dulces) para encontrar el dulce con el código ingresado.
 
@@ -193,6 +193,26 @@ Si se encuentra un dulce con el código ingresado, se verifica si el código tie
 Si el código tiene una longitud válida, se actualizan las etiquetas de búsqueda en la interfaz gráfica con los datos del dulce encontrado.
 
 Si no se encuentra un dulce con el código ingresado, se muestra un mensaje de advertencia.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Controlador 14](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/263a2dc1-6114-4a66-9780-f3b86f4e0c3e)
+
+Aquí está la documentación para las partes adicionales del código:
+
+![Controlador 14-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/52f1924d-6d7e-4438-9423-d6edb5ce92d1)
+
+Este bloque de código se ejecuta cuando se activa un evento en el botón llamado botonRegresar dentro de un objeto vista. La acción realizada consiste en restablecer los campos de búsqueda en la interfaz gráfica (areaTextoBuscar, etiquetaBuscarNombre, etiquetaBuscarCategoria, etiquetaBuscarCantidad, etiquetaBuscarPrecio), ocultar el panel de búsqueda y mostrar el panel principal.
+
+![Controlador 14-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/48e4be82-0e61-40e4-9709-3041a507f263)
+
+Este bloque de código se ejecuta cuando se activa un evento en el quinto botón del arreglo llamado botonesPanelPrincipal dentro de un objeto vista. La acción realizada consiste en iterar sobre la lista de dulces (modelo.lista_dulces) y mostrar los datos de cada dulce en un componente de área de texto llamado areaTextoListar en la interfaz gráfica. Luego, se oculta el panel principal y se muestra el panel de listar.
+
+![Controlador 14-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/dc57fc15-019b-454f-b239-02ebedc0934a)
+
+Este bloque de código se ejecuta cuando se activa un evento en el botón llamado botonRegresarListar dentro de un objeto vista. La acción realizada consiste en restablecer el contenido del componente de área de texto areaTextoListar, ocultar el panel de listar y mostrar el panel principal.
+
+FIN DEL CÓDIGO
 
 
 
