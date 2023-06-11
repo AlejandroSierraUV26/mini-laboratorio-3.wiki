@@ -78,6 +78,23 @@ Se muestra un mensaje informativo que muestra el código generado.
 
 Se restablecen los campos de texto a su estado inicial y se oculta el panel de inserción. Luego, se muestra el panel principal y se agrega a la vista.
 
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Controlador 8](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/087a5fd8-6c4b-43ef-9947-845cea2468b6)
+
+se manejan dos eventos de acción adicionales. Aquí está la descripción de esos eventos:
+
+![Controlador 8-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/01400439-0441-4d42-b20a-939d4ca08aef)
+
+Si el evento proviene del botón vista.botonesPanelPrincipal[1], se verifica si la lista de dulces del modelo contiene al menos un elemento. Si es así, se oculta el panel principal y se muestra el panel de actualización. En caso contrario, se muestra un mensaje de advertencia indicando que no se pueden actualizar dulces si no se ha ingresado al menos uno.
+
+![Controlador 8-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/5a33f7f7-a706-4590-a489-fb3c3742770f)
+
+Si el evento proviene del botón vista.botonEnviarActualizar, se itera sobre la lista de dulces del modelo para buscar si existe un dulce con el código ingresado en el campo de texto vista.areaTextoActualizar. Si se encuentra una coincidencia, se verifica si el campo de texto está vacío o si su longitud es menor que 6 caracteres. Si alguna de estas condiciones se cumple, se muestra un mensaje de advertencia indicando que el código debe tener 6 caracteres. En caso contrario, se establece el código como etiqueta en el panel de actualización de datos y se muestra ese panel.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Controlador 9](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/ed39e8a3-a73c-49f5-9aa8-5c5db46da286)
 
 
 
