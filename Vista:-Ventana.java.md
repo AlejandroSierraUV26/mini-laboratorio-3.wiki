@@ -80,3 +80,16 @@ continuamos con la inicialización y configuración de los paneles de la ventana
 
 -Se establecen las dimensiones preferidas de los paneles panelEspacioDerecha y panelEspacioIzquierda con una anchura de 160 píxeles y la altura se mantiene automática (0). La dimensión preferida del panelEspacioAbajo se establece con una altura de 20 píxeles y la anchura se mantiene automática (0).
 
+![Paquete 4-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/9c346ca9-3a94-443a-abc7-2c820f691fc7)
+
+Se establece el color de fondo de los paneles panelEspacioDerecha, panelEspacioIzquierda y panelEspacioAbajo como "#FFF3F9", que es un color codificado en hexadecimal.
+
+![Paquete 4-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/ec3a5b7d-0e45-4540-8670-b33b7ce38017)
+
+-Se agregan los paneles panelEspacioDerecha, panelEspacioIzquierda y panelEspacioAbajo al panelPrincipal2 utilizando la ubicación específica dentro del diseño de borde (BorderLayout). El panelEspacioDerecha se agrega al este (EAST), el panelEspacioIzquierda al oeste (WEST) y el panelEspacioAbajo al sur (SOUTH).
+
+-Se agrega el panelPrincipal3 al panelPrincipal2 en el centro (CENTER) del diseño de borde. Luego, el panelPrincipal2 se agrega al panelPrincipal.
+
+![Paquete 4-4](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/563bdc45-5a91-4b4a-9893-145880209b6d)
+
+Se crean dos paneles adicionales: panelInsertar y panelInsertarEtiquetas. panelInsertar utiliza un diseño de borde y panelInsertarEtiquetas utiliza un diseño de cuadrícula de 4 filas y 2 columnas. Además, se establece el color de fondo del panelInsertarEtiquetas como "#FFF3F9".
