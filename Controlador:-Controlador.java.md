@@ -212,7 +212,6 @@ Este bloque de código se ejecuta cuando se activa un evento en el quinto botón
 
 Este bloque de código se ejecuta cuando se activa un evento en el botón llamado botonRegresarListar dentro de un objeto vista. La acción realizada consiste en restablecer el contenido del componente de área de texto areaTextoListar, ocultar el panel de listar y mostrar el panel principal.
 
-FIN DEL CÓDIGO
-
+FIN DE LA DOCUMENTACIÓN
 
 
