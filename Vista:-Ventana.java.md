@@ -43,3 +43,7 @@ Declara arreglos de cadenas (String) que almacenan las opciones para los paneles
 -Declara varios checkboxes (JCheckBox) que se utilizarán para seleccionar opciones en la ventana.
 
 -Y por último se hace el constructor de la clase Ventana. Llama al método iniciarComponentes() para configurar los componentes de la ventana y luego establece la operación de cierre de la ventana cuando se hace clic en el botón de cierre.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+A partir de aqui se documentará  "private void iniciarComponentes()"
