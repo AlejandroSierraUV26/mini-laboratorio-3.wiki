@@ -1,1 +1,1 @@
-A partir de este punto se documentará el código correspondiente a Ventana.java del paquete Vista
+A partir de aquí se documentara el paquete Vista en la cual se hizo la clase "Ventana.java"
