@@ -1,4 +1,4 @@
-A partir de aquí se documentara el controlador.
+A partir de aquí se documentara el paquete Controlador en la cual se hizo la clase "Controlador.java"
 
 ![Controlador-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/6c111fa5-c647-4edd-9e96-4c6c4d662465)
 
