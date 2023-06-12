@@ -47,3 +47,30 @@ Declara arreglos de cadenas (String) que almacenan las opciones para los paneles
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
 A partir de aqui se documentará  "private void iniciarComponentes()"
+
+![Paquete 3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/919c0c8f-1252-49db-ac6e-fa09733dedb9)
+
+El método iniciarComponentes() se encarga de inicializar y configurar los componentes de la ventana.
+
+![Paquete 3-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/5788a597-602f-4103-8d0a-7761148b1f55)
+
+Crea un nuevo panel llamado panelPrincipal y lo agrega al contenido del contenedor principal de la ventana.
+
+![Paquete 3-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/b128b426-2533-4289-a4c9-bb890f7ed10f)
+
+Crea un objeto ImageIcon llamado imagenIcono, que carga la imagen "Rincon_Dulce.jpg" ubicada en el directorio "/imagen" del proyecto. Luego, crea un JLabel llamado logoRinconDulce utilizando imagenIcono y lo agrega al panelPrincipal. El panelPrincipal utiliza un diseño de cuadrícula de 2 filas y 1 columna para organizar sus componentes y también establece el color de fondo del panelPrincipal como "#FFF3F9", que es un color codificado en hexadecimal.
+
+![Paquete 3-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/c2227c92-e8bf-46a6-b28f-d494720ff9c8)
+
+Crea dos paneles adicionales: panelPrincipal2 y panelPrincipal3. panelPrincipal2 utiliza un diseño de borde y panelPrincipal3 utiliza un diseño de cuadrícula de 5 filas y 1 columna.
+
+![Paquete 3-4](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/284909e6-344d-44ca-b08d-71b7a1013554)
+
+Dentro de un bucle for, se crean y configuran los botones del panelPrincipal3. Cada botón se inicializa, se establece su fuente, texto y borde, y se agrega al panelPrincipal3.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 4](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/34bb9a71-b144-4925-882a-65c1c69c8675)
+
+continuamos con la inicialización y configuración de los paneles de la ventana.
+
