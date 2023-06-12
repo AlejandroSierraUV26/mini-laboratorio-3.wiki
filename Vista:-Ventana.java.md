@@ -93,3 +93,70 @@ Se establece el color de fondo de los paneles panelEspacioDerecha, panelEspacioI
 ![Paquete 4-4](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/563bdc45-5a91-4b4a-9893-145880209b6d)
 
 Se crean dos paneles adicionales: panelInsertar y panelInsertarEtiquetas. panelInsertar utiliza un diseño de borde y panelInsertarEtiquetas utiliza un diseño de cuadrícula de 4 filas y 2 columnas. Además, se establece el color de fondo del panelInsertarEtiquetas como "#FFF3F9".
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 5](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/2067fdd6-e364-4d6e-887a-8de9d3bafe5c)
+
+En este fragmento de código se crearon y configuraron los componentes de texto y el JComboBox en la ventana.
+
+![Paquete 5-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/9624efd5-cc1b-4619-ae4c-1d92852ee1c3)
+
+-Se crean tres objetos de tipo JTextArea llamados areaTextoNombre, areaTextoPrecio y areaTextoCantidad.
+
+-Se establece la fuente del texto en los objetos areaTextoNombre, areaTextoPrecio y areaTextoCantidad como "Arial" con negrita y tamaño de fuente 25.
+
+![Paquete 5-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/967eb324-9ed6-4617-8505-1b20bde8ebec)
+
+-Se crean tres objetos de tipo JScrollPane llamados scroll, scroll2 y scroll3, que se utilizan para agregar barras de desplazamiento a los objetos areaTextoNombre, areaTextoPrecio y areaTextoCantidad. Las barras de desplazamiento vertical están desactivadas (VERTICAL_SCROLLBAR_NEVER), mientras que las barras de desplazamiento horizontal están siempre activas (HORIZONTAL_SCROLLBAR_ALWAYS).
+
+-Se establece un borde personalizado con un ancho de 30 píxeles para los objetos scroll, scroll2 y scroll3. El color del borde se establece como el color de fondo del panel principal, codificado en hexadecimal (#FFF3F9).
+
+![Paquete 5-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/de1a5ef8-7455-4633-bbe8-c6f66cce8437)
+
+Se crea un objeto JComboBox llamado categorias utilizando el arreglo opciones como elementos disponibles en la lista desplegable. Se establece un borde personalizado y una fuente para el JComboBox.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 6](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/4a52ba9c-764e-4124-8c56-c099a41a984b)
+
+El bucle for itera sobre el arreglo etiquetasPanelInsertar y realiza las siguientes acciones para cada iteración:
+
+-Se crea un objeto JLabel llamado etiquetasPanelInsertar[i].
+
+-Se establece el texto del JLabel utilizando el arreglo opcionesPanelEtiquetas en la posición i.
+
+-Se establece la fuente del texto en negrita y tamaño de fuente 40.
+
+-Se alinea el texto en el centro horizontal (SwingConstants.CENTER).
+
+-Dependiendo del valor de i, se agrega el JLabel correspondiente y un componente de desplazamiento al panelInsertarEtiquetas. Si i es igual a 0, se agrega el primer JLabel y el componente de desplazamiento scroll, si i es igual a 1, se agrega el segundo JLabel y el JComboBox categorias, si i es igual a 2, se agrega el tercer JLabel y el componente de desplazamiento scroll2, y si i no cumple ninguna de las condiciones anteriores, se agrega el cuarto JLabel y el componente de desplazamiento scroll3.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 7](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/e4086ecb-dd66-4d27-a110-e67c23c48720)
+
+Se siguen creando y configurando componentes adicionales en la ventana.
+
+![Paquete 7-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/8ac321e4-9eb9-492d-9f57-c3d1ade13d46)
+
+Se crea un objeto JButton llamado botonEnviarInsertar con el texto "Enviar".
+
+![Paquete 7-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/f5e1c7eb-dba4-4e6a-bf7d-b48d77c07a35)
+
+Se agrega el panel panelInsertarEtiquetas al panel panelInsertar utilizando el esquema de diseño de BorderLayout, con ubicación en el centro. Luego, se agrega el botón botonEnviarInsertar al panel panelInsertar en la ubicación sur del BorderLayout.
+
+![Paquete 7-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/ed13e3e2-e450-4e54-a9ba-b891fdf25f31)
+
+-Se crean tres paneles panelActualizar, panelActualizarDatos y panelActualizarOpciones, con diferentes esquemas de diseño de cuadrícula.
+
+-Se establece el color de fondo de los paneles panelActualizar, panelActualizarDatos y panelActualizarOpciones como el color especificado en hexadecimal (#FFF3F9).
+
+![Paquete 7-4](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/ca157081-fc03-4937-9d65-cf26bf1a6d52)
+
+Se crea un objeto JLabel llamado etiquetaActualizar con el texto "Ingrese el código". Se establece la fuente del texto en negrita y tamaño de fuente 40, y se alinea el texto en el centro horizontal.
+
+![Paquete 7-5](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/1e8ef594-bd9c-4e1d-a709-b14f7d6d7d3f)
+
+Se crea un objeto JTextArea llamado areaTextoActualizar. Se establece un borde personalizado con un ancho de 45 píxeles para el área de texto. Se establece la fuente del texto en negrita y tamaño de fuente 50. Se agrega un KeyListener al área de texto para limitar la longitud del texto a 6 caracteres, consumiendo los eventos de teclado adicionales.
+
