@@ -1,0 +1,1 @@
+A partir de este punto se documentará el código correspondiente a Ventana.java del paquete Vista
