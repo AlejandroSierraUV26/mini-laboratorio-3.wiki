@@ -160,3 +160,57 @@ Se crea un objeto JLabel llamado etiquetaActualizar con el texto "Ingrese el có
 
 Se crea un objeto JTextArea llamado areaTextoActualizar. Se establece un borde personalizado con un ancho de 45 píxeles para el área de texto. Se establece la fuente del texto en negrita y tamaño de fuente 50. Se agrega un KeyListener al área de texto para limitar la longitud del texto a 6 caracteres, consumiendo los eventos de teclado adicionales.
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 8](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/3e765fc9-d614-4cc0-b4d3-c900a980847b)
+
+Se continúa configurando los componentes de la ventana
+
+![Paquete 8-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/48e2ccfd-ce96-46ec-818e-cf67b26f3862)
+
+-Se crea un objeto JButton llamado botonEnviarActualizar con el texto "Enviar". Se establece un borde personalizado con un ancho de 50 píxeles y se configura la fuente del texto en negrita y tamaño de fuente 30.
+
+-Se agregan la etiqueta etiquetaActualizar, el área de texto areaTextoActualizar y el botón botonEnviarActualizar al panel panelActualizar.
+
+![Paquete 8-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/29ef687d-1c54-4a66-a71c-3150b91523a8)
+
+Se crea un objeto JLabel llamado etiquetaActualizarDatos con el texto "CODIGO". Se establece la fuente del texto en negrita y tamaño de fuente 40, y se alinea el texto en el centro horizontal.
+
+![Paquete 8-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/1833479c-2936-4b07-a777-5d2baad08579)
+
+Se crean tres objetos JCheckBox llamados checkBox1, checkBox2 y checkBox3 con los textos "Nombre", "Precio" y "Cantidad" respectivamente. Se establece el color de fondo de los checkboxes como el color especificado en hexadecimal (#FFF3F9). Además, se configura la fuente del texto en negrita y tamaño de fuente 20.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 9](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/026afd9e-09e3-4fcf-a08a-3fc63108612b)
+
+En este fragmento de código se agregan escuchadores de eventos a los checkboxes checkBox1, checkBox2 y checkBox3. Cada escuchador de eventos implementa la interfaz ItemListener y define el método itemStateChanged(ItemEvent e) para responder a los cambios de estado de los checkboxes.
+
+Se agrega un escuchador de eventos al checkBox1. Cuando el estado del checkbox cambia, se verifica si ha sido seleccionado (ItemEvent.SELECTED). Si es así, se hace visible el scroll4 que contiene un área de texto. Si no ha sido seleccionado, se oculta el scroll4.
+
+De manera similar, se agregan escuchadores de eventos a checkBox2 y checkBox3 para controlar la visibilidad de scroll5 y scroll6 respectivamente, según el estado de los checkboxes.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 10](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/2bb8579c-7c03-4176-a75e-5751279363a1)
+
+Continuamos con la configuración de los componentes de la ventana
+
+![Paquete 10-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/795a87bb-33b0-442b-ac91-b927cb7f3eeb)
+
+Se crean dos etiquetas de relleno (etiquetaRelleno1 y etiquetaRelleno2) que se utilizan para crear espacios en blanco en el diseño del panel.
+
+![Paquete 10-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/dff86b60-ee0d-4088-87bb-04d2c997d334)
+
+Se crean tres áreas de texto (areaTextoActualizarNombre, areaTextoActualizarPrecio y areaTextoActualizarCantidad) para ingresar los nuevos valores de actualización.
+
+![Paquete 10-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/b5a751f9-95a1-4f99-b061-eb44e4ab2467)
+
+Se crean tres objetos JScrollPane (scroll4, scroll5 y scroll6) que contienen las áreas de texto de actualización. Estos componentes permiten desplazarse dentro de las áreas de texto cuando el contenido excede el tamaño visible.
+
+![Paquete 10-4](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/86e29b61-989a-473f-b650-25238de30c61)
+
+-Se crea un botón de envío (botonEnviarActualizarOpciones) para enviar las opciones de actualización. Se le asigna un texto y se le aplica un estilo de fuente y un borde personalizado.
+
+-Inicialmente, los scrolls de las áreas de texto de actualización se establecen como invisibles para ocultarlos. Su visibilidad se controlará mediante los checkboxes correspondientes en la interfaz.
+
