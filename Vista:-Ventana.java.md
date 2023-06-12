@@ -74,3 +74,9 @@ Dentro de un bucle for, se crean y configuran los botones del panelPrincipal3. C
 
 continuamos con la inicialización y configuración de los paneles de la ventana.
 
+![Paquete 4-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/23b82f93-27de-4e73-b865-5bd102a612a8)
+
+-Se crean tres paneles adicionales: panelEspacioDerecha, panelEspacioIzquierda y panelEspacioAbajo.
+
+-Se establecen las dimensiones preferidas de los paneles panelEspacioDerecha y panelEspacioIzquierda con una anchura de 160 píxeles y la altura se mantiene automática (0). La dimensión preferida del panelEspacioAbajo se establece con una altura de 20 píxeles y la anchura se mantiene automática (0).
+
