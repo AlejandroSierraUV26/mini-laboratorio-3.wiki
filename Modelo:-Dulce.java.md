@@ -9,11 +9,11 @@ El código comienza con la declaración del paquete "Modelo" y las importaciones
 
 ![inicio-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/98cc69ec-e1b2-4cf5-a9d2-92ce7d189228)
 
-Se define la clase Dulce, que es una clase pública. Esta clase representa un objeto de tipo dulce. Se declara una variable de instancia llamada lista_dulces que es un ArrayList de objetos de tipo Dulce. Esta lista se utiliza para almacenar una colección de objetos de tipo Dulce. 
+-Se define la clase Dulce, que es una clase pública. Esta clase representa un objeto de tipo dulce. Se declara una variable de instancia llamada lista_dulces que es un ArrayList de objetos de tipo Dulce. Esta lista se utiliza para almacenar una colección de objetos de tipo Dulce. 
 
-Se definen las variables de instancia nombre, categoria, cantidad, precio y codigo. Estas variables representan los atributos de un objeto de tipo Dulce y son de tipo String, String, short, short y String respectivamente. 
+-Se definen las variables de instancia nombre, categoria, cantidad, precio y codigo. Estas variables representan los atributos de un objeto de tipo Dulce y son de tipo String, String, short, short y String respectivamente. 
 
-Por último se define el constructor de la clase Dulce. El constructor acepta los valores iniciales de nombre, codigo, categoria, cantidad y precio y los asigna a las variables de instancia correspondientes.
+-Por último se define el constructor de la clase Dulce. El constructor acepta los valores iniciales de nombre, codigo, categoria, cantidad y precio y los asigna a las variables de instancia correspondientes.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -71,14 +71,14 @@ Y el otro método setter (setLista_dulces()) establece la lista de dulces (Array
 
 ![inicio-13](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/99b4bf2c-7add-480f-9d63-d736971378d1)
 
-El método (psbotonInsertar()) muestra un mensaje emergente usando JOptionPane que indica que el botón de inserción ha sido presionado. En este caso, simplemente muestra un mensaje en una ventana emergente.
+-El método (psbotonInsertar()) muestra un mensaje emergente usando JOptionPane que indica que el botón de inserción ha sido presionado. En este caso, simplemente muestra un mensaje en una ventana emergente.
 
-El método (psbotonActualizar()) muestra un mensaje emergente usando JOptionPane que indica que el botón de actualización ha sido presionado. En este caso, simplemente muestra un mensaje en una ventana emergente.
+-El método (psbotonActualizar()) muestra un mensaje emergente usando JOptionPane que indica que el botón de actualización ha sido presionado. En este caso, simplemente muestra un mensaje en una ventana emergente.
 
-El método (psbotonEliminar()) muestra un mensaje emergente usando JOptionPane que indica que el botón de eliminación ha sido presionado. En este caso, simplemente muestra un mensaje en una ventana emergente.
+-El método (psbotonEliminar()) muestra un mensaje emergente usando JOptionPane que indica que el botón de eliminación ha sido presionado. En este caso, simplemente muestra un mensaje en una ventana emergente.
 
-El método (psbotonBuscar()) muestra un mensaje emergente usando JOptionPane que indica que el botón de búsqueda ha sido presionado. En este caso, simplemente muestra un mensaje en una ventana emergente.
+-El método (psbotonBuscar()) muestra un mensaje emergente usando JOptionPane que indica que el botón de búsqueda ha sido presionado. En este caso, simplemente muestra un mensaje en una ventana emergente.
 
-El método (psbotonListar()) muestra un mensaje emergente usando JOptionPane que indica que el botón de listado ha sido presionado. En este caso, simplemente muestra un mensaje en una ventana emergente.
+-El método (psbotonListar()) muestra un mensaje emergente usando JOptionPane que indica que el botón de listado ha sido presionado. En este caso, simplemente muestra un mensaje en una ventana emergente.
 
 FIN DE LA DOCUMENTACIÓN
