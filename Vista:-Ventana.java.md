@@ -214,3 +214,65 @@ Se crean tres objetos JScrollPane (scroll4, scroll5 y scroll6) que contienen las
 
 -Inicialmente, los scrolls de las áreas de texto de actualización se establecen como invisibles para ocultarlos. Su visibilidad se controlará mediante los checkboxes correspondientes en la interfaz.
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 11](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/6f42c407-49c7-4002-91b5-885cfee83c67)
+
+Se inicia la configuración del panel de eliminación
+
+![Paquete 11-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/8a8e8764-6b74-43f2-a085-4f6acb9ed8d8)
+
+Se agregan los componentes al panel panelActualizarOpciones. Los checkboxes y scrolls corresponden a las opciones de actualización, y las etiquetas de relleno se utilizan para espaciar visualmente los componentes. El botón botonEnviarActualizarOpciones se agrega al final.
+
+![Paquete 11-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/0c504525-4394-4664-8a06-2ef4fc28e89d)
+
+Se agregan los componentes al panel panelActualizarDatos. La etiqueta etiquetaActualizarDatos se muestra en la parte superior y el panel panelActualizarOpciones, que contiene las opciones de actualización, se muestra debajo.
+
+![Paquete 11-3](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/70e924e8-09e6-4688-a792-a624b7a3a88d)
+
+Se configura el panel de eliminación panelEliminar con un diseño de borde y un fondo de color. Se crea la etiqueta etiquetaEliminar para indicar al usuario que ingrese el código a eliminar. La etiqueta tiene un tamaño de fuente grande y se alinea al centro.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 12](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/e12c30b6-48d2-4e55-9d04-f6e5ba5a5e1b)
+
+Se continúa la configuración del panel de eliminación y se comienza a configurar el panel de búsqueda.
+
+![Paquete 12-1](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/e0471fce-bf42-4556-ace8-a05d12108074)
+
+Se configura el panel de eliminación panelEliminar con la etiqueta etiquetaEliminar en la parte superior, el área de texto areaTextoEliminar en el centro y el botón botonEliminar en la parte inferior.
+
+![Paquete 12-2](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/998ec68a-1fe0-45f0-85fb-3bed7aafe97a)
+
+Se crea el panel de búsqueda panelBuscar con un diseño de cuadrícula de 2 filas y 1 columna. Además, se crea el panel panelBuscarSuperior con un diseño de cuadrícula de 3 filas y 1 columna, y se establece su color de fondo.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 13](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/5d992314-4d19-4f1c-bbbd-0f187752f82e)
+
+
+Se configuran los elementos restantes del panel de búsqueda.
+
+-Se crea la etiqueta etiquetaBuscar con el texto "Ingrese el código" y se configura su estilo y alineación. Luego, se crea el área de texto areaTextoBuscar con un borde y estilo de fuente personalizados, y se agrega un KeyListener para limitar su longitud. Finalmente, se crea el botón botonBuscar con un borde y estilo de fuente personalizados.
+
+-El panel panelBuscarSuperior se actualiza agregando los elementos etiquetaBuscar, areaTextoBuscar y botonBuscar.
+
+-También se crean las etiquetas etiquetaBuscarNombre, etiquetaBuscarCategoria, etiquetaBuscarCantidad y etiquetaBuscarPrecio con estilos de fuente y alineaciones personalizados.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![Paquete 14](https://github.com/AlejandroSierraUV26/mini-laboratorio-3/assets/105499615/d5fc1096-9377-4ada-8e47-4031ae3a35f8)
+
+Se agregan los elementos restantes para el panel de listar.
+
+Se crea el botón botonRegresar con el texto "Regresar". Luego, se agregan las etiquetas etiquetaBuscarNombre, etiquetaBuscarCategoria, etiquetaBuscarCantidad y etiquetaBuscarPrecio, así como el botón botonRegresar, al panel panelBuscarInferior.
+
+Se actualiza el panel panelBuscar agregando los paneles panelBuscarSuperior y panelBuscarInferior.
+
+Luego, se crea el panel panelListar con un diseño de BorderLayout.
+
+Se configura el área de texto areaTextoListar como no editable, con fondo y estilo de fuente personalizados.
+
+Se crea el objeto scroll7 como un JScrollPane que contiene el área de texto areaTextoListar, con barras de desplazamiento verticales.
+
+Finalmente, se crea el botón botonRegresarListar con el texto "Regresar". El área de texto y el botón se agregan al panel panelListar con las respectivas ubicaciones en el BorderLayout.
