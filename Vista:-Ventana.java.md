@@ -276,3 +276,5 @@ Se configura el área de texto areaTextoListar como no editable, con fondo y est
 Se crea el objeto scroll7 como un JScrollPane que contiene el área de texto areaTextoListar, con barras de desplazamiento verticales.
 
 Finalmente, se crea el botón botonRegresarListar con el texto "Regresar". El área de texto y el botón se agregan al panel panelListar con las respectivas ubicaciones en el BorderLayout.
+
+FIN DE LA DOCUMENTACIÓN
